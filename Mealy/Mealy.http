@@ -1,0 +1,6 @@
+@Mealy_HostAddress = http://localhost:5077
+
+GET {{Mealy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
