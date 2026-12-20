@@ -40,23 +40,6 @@ app.MapGet("/weatherforecast", () =>
     })
     .WithName("GetWeatherForecast");
 
-app.MapGet("/meals", async (MealyDbContext db) =>
-    await db.Meals
-        .OrderByDescending(m => m.DateCooked)
-        .Select(m => new
-        {
-            m.Id,
-            m.Name,
-            m.Category,
-            m.Description,
-            m.ImagePath,
-            m.DateCooked,
-            AverageRating = m.Ratings.Any() ? m.Ratings.Average(r => r.Rating) : (double?)null,
-            RatingCount = m.Ratings.Count
-        })
-        .ToListAsync());
-
-
 app.Run();
 
 record WeatherForecast(DateOnly Date, int TemperatureC, string? Summary)
