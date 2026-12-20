@@ -10,10 +10,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("93ace3a5-a3b3-4ab2-b7d5-ee2b0f25fa37")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mealy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b1457a8f4ca82ac76b2db540842ca131cff2c0e3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fa95356fb95becc8cf6cef9d909ccaa452e2bc7f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mealy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mealy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
